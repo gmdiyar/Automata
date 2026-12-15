@@ -3,7 +3,7 @@
 ## Conway’s Game of Life
 Conway’s game of life is a cellular automation program created by mathematician John Horton Conway. The game starts with an initial state, with evolutions occurring in discrete time steps. Each cell evolves depending on the conditions of its Moore neighborhood (shown below).
 
-<img src="/assets/mooreNeighborhood.png" width="400">
+<img src="/images/mooreNeighborhood.png" width="300">
 
 ## Rules
 1. Any live cell with fewer than two live neighbours dies, as if by underpopulation.
