@@ -14,4 +14,4 @@ Conway’s game of life is a cellular automation program created by mathematicia
 
 ## Rule 110
 
-<img src="/images/rule110.gif" width="300">
+<img src="/images/rule110.gif" width="500">
