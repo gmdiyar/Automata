@@ -30,3 +30,10 @@ This
 
 ### Similarly, 3D automata demonstrator:
 > https://williamyang98.github.io/3D-Cellular-Automata/
+
+# As it relates to nature
+
+The reason cellular automata is studied almost as its own sub-discipline of computer science is because of the incredible connections it exposes. We have observed that the patterns emerging from simple rules can be found in nature. This naturally raises the question of whether our own universe is governed by similar rules; if so, who, if anyone or anything, is the programmer?
+
+<img src="/images/rule30.png" width="500">
+<img src="/images/Textile_cone.JPG" width="500">
