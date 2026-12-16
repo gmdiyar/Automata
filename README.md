@@ -12,6 +12,21 @@ Conway’s game of life is a cellular automation program created by mathematicia
 4. Any dead cell with exactly three live neighbours becomes a live cell, as if by reproduction.
 > At any given generation, a cell is either live or dead. I.E, filled in or blank.
 
+These simple rules create complex 'beings' that form and interact. Try it out with the link
+> https://playgameoflife.com/
+
 ## Rule 110
 
 <img src="/images/rule110.gif" width="500">
+
+Incredibly, rule 110 is Turing-complete
+
+This 
+> A great, short introduction into cellular automata:
+> https://www.youtube.com/watch?v=W1zKu3fDQR8
+
+### To experiment with all the different rules:
+> https://davidfreeborn.github.io/cellular-automaton-explorer/
+
+### Similarly, 3D automata demonstrator:
+> https://williamyang98.github.io/3D-Cellular-Automata/
